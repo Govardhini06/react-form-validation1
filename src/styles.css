@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.form {
+  max-width: 400px;
+  margin: auto;
+  padding: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+}
+
+.phone {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.error {
+  border: 1px solid red;
+}
+
+span {
+  color: red;
+  font-size: 12px;
+}
